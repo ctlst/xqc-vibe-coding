@@ -14,8 +14,17 @@ The source material is chaotic on purpose. This glossary preserves the words and
 - **“We're going cook mode.”** Matching dialogue in the [Dec 11 Kick mirror, 06:47:20](https://www.youtube.com/watch?v=yLdvRbVcCLs&t=24440s) and the [Twitch replay, 06:47:44](https://www.twitch.tv/videos/2956082200?t=6h47m44s) places the earlier handoff clip in this broadcast. The Kick captions then mark replies as a different voice, apparently the assistant; “Understood” still does not verify dispatch or persistence.
 - **“You're fired. No, you're rehired.”** In the [Dec 11 engine-sound pass, 04:32:32](https://www.youtube.com/watch?v=yLdvRbVcCLs&t=16352s), xQc immediately walks the joke back and asks for another sound. The actionable request is the sound change, not deletion, termination, or a rollback.
 
+- **“Zerg it.”** At [01:59:23 on Twitch](https://www.twitch.tv/videos/2957890644?t=1h59m23s), xQc describes “zerg it” as “swarming times 10”; the [Gaming edit at 00:36:04](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2164s) carries the same dialogue. That's his spoken shorthand, not evidence of a tenfold worker count or speedup.[1][3]
+- **“Cook with the mega swarm” / “melt some CPUs.”** In the Dec 13 game brief, the apparent streamer asks for broad delegation, then follows with exaggerated CPU banter at [09:24:11–09:24:21](https://www.twitch.tv/videos/2957890644?t=9h24m11s). A later “you're fired anyway” line at [10:46:12](https://www.twitch.tv/videos/2957890644?t=10h46m12s) is part of a riff asking for new concepts. Neither is an instruction to damage hardware, drop safeguards, or terminate unrelated work.[1][3]
+- **“Make no mistakes.”** At [00:19:56 on Dec 13](https://www.twitch.tv/videos/2957890644?t=0h19m56s), the machine transcript has the apparent streamer append it to a broad Roblox request. The phrase still supplies no acceptance test.[1]
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”
 
 In an actual skill, **fired** should stop or redirect the current work, never imply deleting files or undoing unrelated changes. **Mega swarm** should be explicit permission to consider parallel work, not permission to spend more, bypass approvals, or claim workers ran when they didn't.
+
+## Sources
+
+[1] https://www.twitch.tv/videos/2957890644
+[3] https://www.youtube.com/watch?v=9Ua34HrWjXc

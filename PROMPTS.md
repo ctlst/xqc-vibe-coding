@@ -47,7 +47,7 @@ Keep coding workers and running game instances under separate caps: [worker limi
 Adapted from the verbal handoff in [transcript](Transcripts/X-2131635631868825607.md), not a recovered prompt.
 
 ```text
-When I say “swarm this,” I mean: split this task into independent pieces and delegate only the pieces that can be worked on and checked separately. First tell me the pieces, who owns each, and who integrates them. If delegation is unavailable or the tasks share an editor or files, say so and work serially. Keep the existing approval and spending limits. Acknowledge the rule now; don’t start work until I give you a task. On the first real run, report which workers actually ran and what the combined check verified.
+When I say “swarm this,” I mean: split this task into independent pieces and delegate only the pieces that can be worked on and checked separately. First tell me the pieces, who owns each, and who integrates them. Keep one conversation as the place I issue tasks and get results; workers return their results to the integrator. If delegation is unavailable or the tasks share an editor or files, say so and work serially. “Zerg it” does not multiply worker or test limits; keep the existing approval and spending limits. Acknowledge the rule now; don’t start work until I give you a task. On the first real run, report which workers actually ran and what the combined check verified.
 ```
 
 ## 7. Keep the xQc-isms

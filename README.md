@@ -36,6 +36,8 @@ In the 52-second X clip, he describes what “swarm” means in his Claude workf
 
 The Dec 9 full replay adds an important corrective: around 04:30:57–04:31:46 he talks through work that depends on resizing the island and asks one worker not to occupy the editor playtest while the forest team is using it. Around 06:48:37 he describes separate test instances to avoid waiting on the same editor. The lesson is to identify dependencies and shared test resources before dispatching workers. More workers do not remove a serial dependency; they can make it worse.[4]
 
+On Dec 13 at [02:10:43](https://www.twitch.tv/videos/2957890644?t=2h10m43s), the apparent streamer describes a main chat that receives his request and distributes it to other chats or workers. At [05:04:16](https://www.twitch.tv/videos/2957890644?t=5h4m16s), a conversation participant points out that more workers do not necessarily make things faster; the exchange turns to tasks that can only be done one at a time. The same exchange appears in the [Gaming edit at 03:06:01](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=11161s), not an independent broadcast. The useful distinction is between one place to dispatch work and whether that work is actually divisible. Neither passage verifies worker launches or a speedup.[7][8]
+
 ## Strengths and failure modes
 
 - **Strong product sense:** He can move from feel to constraints (layout, spawn, carrying capacity, vehicle paths) and rejects work that looks polished but does not answer the question he is testing.[1][2][3]
@@ -66,3 +68,5 @@ For a correction: **“I did X. It did Y. I wanted Z. Keep A. Fix only B. Show m
 [4] https://www.twitch.tv/videos/2954257006
 [5] https://x.com/alexmichael/status/2131635631868825607
 [6] https://www.youtube.com/watch?v=yLdvRbVcCLs
+[7] https://www.twitch.tv/videos/2957890644
+[8] https://www.youtube.com/watch?v=9Ua34HrWjXc

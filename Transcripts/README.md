@@ -4,6 +4,7 @@ Machine transcripts of public source recordings. Simulcast mirrors and edited cu
 
 - [Dec 09 — Full Twitch stream](2954257006.md)
 - [Dec 11, 2026 — xQc full broadcast (Kick simulcast captions)](2956082200.md)
+- [Dec 13, 2026 — xQc full Twitch broadcast (machine transcript)](2957890644.md)
 - [Dec 10 — Full Kick stream](DZVgSbvWzcA.md)
 - [xQc explains “swarm” in a Claude-to-Codex handoff](X-2131635631868825607.md)
 - [My AI Roblox Game is Getting GOOD](atwowo-Nebg.md)
