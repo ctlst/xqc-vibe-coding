@@ -28,6 +28,8 @@ Hold up. In [mode], I spawn at [location] and do [steps]. It currently [actual r
 Reproduce it, fix the smallest thing that explains it, and run the same test again. If this involves two players, verify it with two clients and report what each client sees. Include files changed and any untested cases.
 ```
 
+For a cycling control, give the full sequence: “Start at [empty]. The first click shows [half], the second [full], the third [empty] again. Verify the displayed and stored state after each click. Check the visual restyle separately.”
+
 ## 4. Dial back an overbuilt pass
 
 ```text

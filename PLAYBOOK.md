@@ -1,6 +1,6 @@
 # How xQc prompts while vibe coding
 
-Original research notes and a practical adaptation of the Dec 9–13, 2026 streams. [PROMPTS](PROMPTS.md) is the paste-ready version; [SKILL](SKILL.md) is the reusable agent workflow. The examples below cite caption timestamps, not the streamer's hidden system prompts or files.
+Original research notes and a practical adaptation of the Dec 9–15, 2026 streams. [PROMPTS](PROMPTS.md) is the paste-ready version; [SKILL](SKILL.md) is the reusable agent workflow. The examples below cite replay timestamps, not the streamer's hidden system prompts or files.
 
 ## What to copy
 
@@ -20,6 +20,8 @@ Original research notes and a practical adaptation of the Dec 9–13, 2026 strea
 
 10. **Use one place to dispatch work; keep dependencies serial.** At [02:10:43](https://www.twitch.tv/videos/2957890644?t=2h10m43s), the apparent streamer describes issuing requests in one main chat and having it distribute tasks. Later, at [05:04:16](https://www.twitch.tv/videos/2957890644?t=5h4m16s), a participant notes that using more workers does not necessarily make the work faster, and the discussion turns to tasks that must run one at a time. The [Gaming edit at 03:06:01](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=11161s) carries the latter exchange. Use one coordinator to decide which tasks can run independently and which must wait, then report actual dispatch and verification in that same conversation.[22][24]
 
+11. **Specify the complete control cycle, including the reset.** At [01:37:35–01:38:34](https://www.twitch.tv/videos/2959784436?t=1h37m35s), the apparent streamer rejects the feeding UI, asks for a central view with per-character status, then describes the food and water buttons cycling from nothing to half to full and back to nothing. The [Gaming edit at 00:10:50](https://www.youtube.com/watch?v=TX7pBc03TPs&t=650s) corroborates the click sequence. Write the states and expected result after each click, then test the wraparound separately from the notebook-page styling; the speech does not verify either implementation.[25][26]
+
 ## Short operational recipe
 
 `Reference → user actions → one slice → keep/change → run the check → next correction.`
@@ -30,9 +32,11 @@ Ask for the behavior and one observable outcome, not a particular implementation
 
 - **Dec 9 primary:** [full Twitch replay](https://www.twitch.tv/videos/2954257006) and [full Kick mirror](https://www.youtube.com/watch?v=4Ze0X0S9JfU), both listed at about 9h 15m. The mirrors did not expose English captions.[12][16] The full Twitch audio was processed locally in 38 segments. The exported [transcript](Transcripts/2954257006.md) excludes machine-generated cues wholly inside verified near-silent intervals; it does not reconstruct muted audio. The early map example comes from the xQc Gaming edit.[5][16]
 - **Dec 10 primary:** [full Kick mirror](https://www.youtube.com/watch?v=DZVgSbvWzcA) and [full Twitch mirror](https://www.youtube.com/watch?v=mFH5Zwon5JM). Both caption tracks were converted to Markdown. They are simulcasts, not two independent days or twice as much distinct speech. The Twitch cap ends about 78 seconds before the listed runtime; the Kick track reaches the end by its cue metadata.[13][15][17]
-- **Coding edits:** The xQc Gaming Dec 9 and Dec 10 cuts and the Dec 11 #5 upload were captioned separately to preserve useful timestamps.[5][6][9] Two further edited clips offered English captions but returned rate-limit errors on download; their titles are indexed but not used to infer spoken behavior.[7][8]
+- **Coding edits:** The xQc Gaming Dec 9 and Dec 10 cuts and the Dec 11 #5 upload were captioned separately to preserve useful timestamps.[5][6][9]
+- Two further edited clips offered English captions but returned rate-limit errors on download; their titles are indexed but not used to infer spoken behavior.[7][8]
 - **Dec 11 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2956082200) (`08:34:58`) and its [Kick simulcast mirror on YouTube](https://www.youtube.com/watch?v=yLdvRbVcCLs) (`08:34:41`) are one broadcast. [transcript](Transcripts/2956082200.md) uses the mirror's English automatic captions rather than trying to reconstruct Twitch's mute-labeled audio. The seek times are specific to each replay.[1][18][21]
 - **Dec 13 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2957890644) (`11:38:44`). [transcript](Transcripts/2957890644.md) uses locally transcribed Twitch audio and preserves timing and mute labels. The [full YouTube replay](https://www.youtube.com/watch?v=XQNxOS3xkVA) did not offer speech captions at retrieval. The [Gaming edit](https://www.youtube.com/watch?v=9Ua34HrWjXc) is shorter and has its own clock; matching dialogue corroborates selected passages, not the full transcript.[22][23][24]
+- **Dec 15 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2959784436) (`11:22:21`). [transcript](Transcripts/2959784436.md) covers the served Twitch audio and marks uncertain repeated text and mute-labeled intervals. The [Gaming cut](https://www.youtube.com/watch?v=TX7pBc03TPs) corroborates selected speech on its separate clock; it is not a second broadcast or a substitute for the replay.[25][26]
 - Machine transcripts can mistranscribe names and numbers, conflate chat/TTS and the streamer, or omit speech. Silent actions, typed-but-unspoken prompts, screen contents, hidden tool settings, and private skill files are not recovered. The workflow files are original adaptations.
 
 ## Sources
@@ -54,3 +58,5 @@ Ask for the behavior and one observable outcome, not a particular implementation
 [22] https://www.twitch.tv/videos/2957890644
 [23] https://www.youtube.com/watch?v=XQNxOS3xkVA
 [24] https://www.youtube.com/watch?v=9Ua34HrWjXc
+[25] https://www.twitch.tv/videos/2959784436
+[26] https://www.youtube.com/watch?v=TX7pBc03TPs

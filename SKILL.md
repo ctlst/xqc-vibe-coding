@@ -31,6 +31,8 @@ Do not substitute this workflow for approval, safety checks, deployment review, 
 6. **Use the result to drive the next prompt.** Name what happened; preserve what works; quantize the change when useful. Revert only scoped changes if a pass overbuilt; preserve user edits. Stop before piling on a second unrelated feature.
 7. **Parallelize only disjoint work.** Give workers separate files or interfaces, name one integrator, and verify the combined result. Keep one user-facing conversation for dispatch and reporting. Treat “zerg it” as optional delegation within the same limits, never a literal multiplier. A task with a prerequisite or shared editor stays serial. Prefer one worker when the work is small. Cap concurrent editor or game instances separately from coding workers; reuse known idle clients or serialize tests when resources are constrained. Don't change reasoning budgets, spending, access, or deployment unless asked.
 
+For a control that cycles, specify its initial state, each transition, and the reset or wraparound. Verify the whole cycle separately from its appearance.
+
 If a user brings shorthand from another coding assistant (for example, “swarm this”), translate it into a trigger, concrete behavior, and a serial fallback. Treat acknowledgment as confirmation of intent only. On first use, verify actual dispatch and the integrated result; don't assume the same capabilities or persistence across tools. See [transcript](Transcripts/X-2131635631868825607.md) for the spoken handoff that motivated this rule.
 
 ## Optional xQc-style commands

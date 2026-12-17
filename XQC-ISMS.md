@@ -18,6 +18,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 - **“Cook with the mega swarm” / “melt some CPUs.”** In the Dec 13 game brief, the apparent streamer asks for broad delegation, then follows with exaggerated CPU banter at [09:24:11–09:24:21](https://www.twitch.tv/videos/2957890644?t=9h24m11s). A later “you're fired anyway” line at [10:46:12](https://www.twitch.tv/videos/2957890644?t=10h46m12s) is part of a riff asking for new concepts. Neither is an instruction to damage hardware, drop safeguards, or terminate unrelated work.[1][3]
 - **“Make no mistakes.”** At [00:19:56 on Dec 13](https://www.twitch.tv/videos/2957890644?t=0h19m56s), the machine transcript has the apparent streamer append it to a broad Roblox request. The phrase still supplies no acceptance test.[1]
 
+- **“Zerg it” with a spoken cap.** At [08:27:05–08:27:19 on Dec 15](https://www.twitch.tv/videos/2959784436?t=8h27m5s), the machine transcript has the apparent streamer repeat “times ten” and then say “128 total for this project.” This is a stated request in context, not a measurement of workers launched, an assistant confirmation, or a recommended limit.[4]
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”
@@ -28,3 +30,4 @@ In an actual skill, **fired** should stop or redirect the current work, never im
 
 [1] https://www.twitch.tv/videos/2957890644
 [3] https://www.youtube.com/watch?v=9Ua34HrWjXc
+[4] https://www.twitch.tv/videos/2959784436

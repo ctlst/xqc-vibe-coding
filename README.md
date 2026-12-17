@@ -30,6 +30,8 @@ At 01:08:45, the garden defense brief unfolds in order: take a plant from garage
 
 At 01:34:21, a playtest exposes a practical problem: the active house is not obviously the one where he spawns. By 01:36:29 his requested behavior is clearer: a second player should also be able to play from their own spawn, and all houses should work in the team test. In the Dec 10 mirror, 05:21:00, he likes the sides of a map but wants a road instead of the center runway, because the center is where players drive and collect crates. These are effective revisions because they name a situation, what should change and, in the road example, why. They are evidence of requested behavior, not proof it shipped.[2][3]
 
+The Dec 15 feeding UI revision at [01:37:35](https://www.twitch.tv/videos/2959784436?t=1h37m35s) gives two separable requirements: a notebook-like look and a food/water control that cycles through half, full, and empty. The sequence also appears in the [Gaming cut at 00:10:50](https://www.youtube.com/watch?v=TX7pBc03TPs&t=650s). The wraparound is a useful regression test; the recording excerpt establishes what he asked for, not whether the build passed it.[9][10]
+
 ### 6. “Swarm” is shorthand for worker delegation, not a magic prompt
 
 In the 52-second X clip, he describes what “swarm” means in his Claude workflow, explicitly maps the phrase to subagents for the new assistant, then asks if it understood. This tells us he builds a conversational vocabulary across tools. It does not tell us what private Claude instructions exist, how many workers he uses, how tasks are assigned, whether Codex launched workers, or whether the rule persisted. The screen notes and audible transcript are separate; an overlay is not proof of a typed prompt.[5]
@@ -70,3 +72,5 @@ For a correction: **“I did X. It did Y. I wanted Z. Keep A. Fix only B. Show m
 [6] https://www.youtube.com/watch?v=yLdvRbVcCLs
 [7] https://www.twitch.tv/videos/2957890644
 [8] https://www.youtube.com/watch?v=9Ua34HrWjXc
+[9] https://www.twitch.tv/videos/2959784436
+[10] https://www.youtube.com/watch?v=TX7pBc03TPs
