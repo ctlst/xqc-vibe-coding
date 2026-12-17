@@ -44,6 +44,8 @@ You're coordinating this pass. Lock the shared interface first: [inputs, outputs
 Keep coding workers and running game instances under separate caps: [worker limit] and [test-client limit]. Reuse idle test clients. If the machine hits the limit, run editor checks in sequence; don't spin up more instances just because I said swarm.
 ```
 
+For a reference-driven polish pass: “Compare [specific traits] in [same view or fixture] before and after. Give a reviewer those checks, not the instruction to keep iterating until it looks good. Stop when they pass or after [pass limit], whichever comes first. Show what improved and what still differs; don't publish.”
+
 ## 6. Port a shorthand command to another coding assistant
 
 Adapted from the verbal handoff in [transcript](Transcripts/X-2131635631868825607.md), not a recovered prompt.

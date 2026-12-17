@@ -40,6 +40,8 @@ The Dec 9 full replay adds an important corrective: around 04:30:57–04:31:46 h
 
 On Dec 13 at [02:10:43](https://www.twitch.tv/videos/2957890644?t=2h10m43s), the apparent streamer describes a main chat that receives his request and distributes it to other chats or workers. At [05:04:16](https://www.twitch.tv/videos/2957890644?t=5h4m16s), a conversation participant points out that more workers do not necessarily make things faster; the exchange turns to tasks that can only be done one at a time. The same exchange appears in the [Gaming edit at 03:06:01](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=11161s), not an independent broadcast. The useful distinction is between one place to dispatch work and whether that work is actually divisible. Neither passage verifies worker launches or a speedup.[7][8]
 
+At [02:53:41 on the Dec 16 mirror](https://www.youtube.com/watch?v=E40rOUkFAEs&t=10421s), the apparent streamer asks for repeated audits with fresh agents against a visual reference, then calls for a “super duper swarm.” The useful distinction is between the reviewer and the comparison target: a fresh reviewer can catch drift, but “looks as good” still needs observable traits, comparable views, and a stop condition. The captions show what was requested, not that workers ran or the design improved.[11]
+
 ## Strengths and failure modes
 
 - **Strong product sense:** He can move from feel to constraints (layout, spawn, carrying capacity, vehicle paths) and rejects work that looks polished but does not answer the question he is testing.[1][2][3]
@@ -74,3 +76,4 @@ For a correction: **“I did X. It did Y. I wanted Z. Keep A. Fix only B. Show m
 [8] https://www.youtube.com/watch?v=9Ua34HrWjXc
 [9] https://www.twitch.tv/videos/2959784436
 [10] https://www.youtube.com/watch?v=TX7pBc03TPs
+[11] https://www.youtube.com/watch?v=E40rOUkFAEs

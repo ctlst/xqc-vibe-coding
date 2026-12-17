@@ -20,6 +20,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“Zerg it” with a spoken cap.** At [08:27:05–08:27:19 on Dec 15](https://www.twitch.tv/videos/2959784436?t=8h27m5s), the machine transcript has the apparent streamer repeat “times ten” and then say “128 total for this project.” This is a stated request in context, not a measurement of workers launched, an assistant confirmation, or a recommended limit.[4]
 
+- **“Super duper swarm” / “zerg it heavy.”** At [02:54:16 on the Dec 16 mirror](https://www.youtube.com/watch?v=E40rOUkFAEs&t=10456s), the apparent streamer uses these phrases after asking for repeated style audits against a reference. They signal emphasis in the spoken brief, not a named mode, proof of agent dispatch, or permission to run an unbounded loop.[5]
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”
@@ -31,3 +33,4 @@ In an actual skill, **fired** should stop or redirect the current work, never im
 [1] https://www.twitch.tv/videos/2957890644
 [3] https://www.youtube.com/watch?v=9Ua34HrWjXc
 [4] https://www.twitch.tv/videos/2959784436
+[5] https://www.youtube.com/watch?v=E40rOUkFAEs

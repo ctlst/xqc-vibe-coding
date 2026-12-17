@@ -22,6 +22,8 @@ Original research notes and a practical adaptation of the Dec 9–15, 2026 strea
 
 11. **Specify the complete control cycle, including the reset.** At [01:37:35–01:38:34](https://www.twitch.tv/videos/2959784436?t=1h37m35s), the apparent streamer rejects the feeding UI, asks for a central view with per-character status, then describes the food and water buttons cycling from nothing to half to full and back to nothing. The [Gaming edit at 00:10:50](https://www.youtube.com/watch?v=TX7pBc03TPs&t=650s) corroborates the click sequence. Write the states and expected result after each click, then test the wraparound separately from the notebook-page styling; the speech does not verify either implementation.[25][26]
 
+12. **Give a reference-driven review loop a stopping rule.** On the Dec 16 mirror at [02:53:41](https://www.youtube.com/watch?v=E40rOUkFAEs&t=10421s), the apparent streamer asks for repeated self-audits with fresh agents until the result looks as good as the reference in style. This is a spoken request, not evidence that the audits ran or the result improved.[28] In your own prompt, name the visual traits to match, compare the same view before and after, and stop after an agreed number of passes or when the checks pass. Keep any final release a separate decision.
+
 ## Short operational recipe
 
 `Reference → user actions → one slice → keep/change → run the check → next correction.`
@@ -37,6 +39,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 - **Dec 11 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2956082200) (`08:34:58`) and its [Kick simulcast mirror on YouTube](https://www.youtube.com/watch?v=yLdvRbVcCLs) (`08:34:41`) are one broadcast. [transcript](Transcripts/2956082200.md) uses the mirror's English automatic captions rather than trying to reconstruct Twitch's mute-labeled audio. The seek times are specific to each replay.[1][18][21]
 - **Dec 13 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2957890644) (`11:38:44`). [transcript](Transcripts/2957890644.md) uses locally transcribed Twitch audio and preserves timing and mute labels. The [full YouTube replay](https://www.youtube.com/watch?v=XQNxOS3xkVA) did not offer speech captions at retrieval. The [Gaming edit](https://www.youtube.com/watch?v=9Ua34HrWjXc) is shorter and has its own clock; matching dialogue corroborates selected passages, not the full transcript.[22][23][24]
 - **Dec 15 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2959784436) (`11:22:21`). [transcript](Transcripts/2959784436.md) covers the served Twitch audio and marks uncertain repeated text and mute-labeled intervals. The [Gaming cut](https://www.youtube.com/watch?v=TX7pBc03TPs) corroborates selected speech on its separate clock; it is not a second broadcast or a substitute for the replay.[25][26]
+- **Dec 16 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2960869986) (`08:13:09`). [transcript](Transcripts/2960869986.md) uses the [full Twitch mirror's English automatic captions](https://www.youtube.com/watch?v=E40rOUkFAEs) on the mirror clock. The transcript marks a caption gap and does not reconstruct missing speech.[27][28]
 - Machine transcripts can mistranscribe names and numbers, conflate chat/TTS and the streamer, or omit speech. Silent actions, typed-but-unspoken prompts, screen contents, hidden tool settings, and private skill files are not recovered. The workflow files are original adaptations.
 
 ## Sources
@@ -60,3 +63,5 @@ Ask for the behavior and one observable outcome, not a particular implementation
 [24] https://www.youtube.com/watch?v=9Ua34HrWjXc
 [25] https://www.twitch.tv/videos/2959784436
 [26] https://www.youtube.com/watch?v=TX7pBc03TPs
+[27] https://www.twitch.tv/videos/2960869986
+[28] https://www.youtube.com/watch?v=E40rOUkFAEs
