@@ -46,6 +46,8 @@ Keep coding workers and running game instances under separate caps: [worker limi
 
 For a reference-driven polish pass: “Compare [specific traits] in [same view or fixture] before and after. Give a reviewer those checks, not the instruction to keep iterating until it looks good. Stop when they pass or after [pass limit], whichever comes first. Show what improved and what still differs; don't publish.”
 
+For a prototype comparison: “Make [number] distinct alternatives for [one design choice]. Keep [same scene, camera, and interaction] fixed. Give each alternative an isolated edit scope. Show the result of the same check for each and tell me the trade-offs. If they share an editor, test them serially. Don't merge any variant until I pick one.” This is an adaptation of the Dec 19 comparison idea, not a recovered prompt.
+
 ## 6. Port a shorthand command to another coding assistant
 
 Adapted from the verbal handoff in [transcript](Transcripts/X-2131635631868825607.md), not a recovered prompt.

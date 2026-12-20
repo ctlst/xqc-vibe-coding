@@ -24,6 +24,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“Super swarm” / “mega swarm” / “make no mistakes, please.”** At [04:18:16–04:18:43 on Dec 17](https://www.twitch.tv/videos/2961588394?t=4h18m16s), the machine transcript has the apparent streamer ask for a “super swarm,” say “make no mistakes, please,” then explain what he would revise versus discard. The apparent streamer uses “mega swarm” again at [08:56:08](https://www.twitch.tv/videos/2961588394?t=8h56m8s). These are spoken cues for emphasis, not proof of dispatch, an agreed worker limit, or acceptance criteria on their own. See the [Dec 17 transcript](Transcripts/2961588394.md) for timing and speaker uncertainty.
 
+- **“Swarm this and make three prototypes.”** At [04:27:13 on Dec 19](https://www.twitch.tv/videos/2963322763?t=4h27m13s), the machine transcript has the apparent streamer tie “swarm this” to three distinct visual prototype builds. Three is a requested deliverable count, not a worker count. The short “swarmed” cue that follows has uncertain attribution and is not proof that any build ran.
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”

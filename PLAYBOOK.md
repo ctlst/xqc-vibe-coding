@@ -1,6 +1,6 @@
 # How xQc prompts while vibe coding
 
-Original research notes and a practical adaptation of the Dec 9–15, 2026 streams. [PROMPTS](PROMPTS.md) is the paste-ready version; [SKILL](SKILL.md) is the reusable agent workflow. The examples below cite replay timestamps, not the streamer's hidden system prompts or files.
+Original research notes and a practical adaptation of the Dec 9–19, 2026 streams. [PROMPTS](PROMPTS.md) is the paste-ready version; [SKILL](SKILL.md) is the reusable agent workflow. The examples below cite replay timestamps, not the streamer's hidden system prompts or files.
 
 ## What to copy
 
@@ -26,6 +26,8 @@ Original research notes and a practical adaptation of the Dec 9–15, 2026 strea
 
 13. **State what would make you keep, revise, or discard a pass.** At [04:18:16](https://www.twitch.tv/videos/2961588394?t=4h18m16s), the machine transcript has the apparent streamer ask for a “super swarm” and then say “make no mistakes.” In the follow-up at [04:18:39](https://www.twitch.tv/videos/2961588394?t=4h18m39s), he describes discarding a result that overshoots the reference or modifying one that captures the gist. The follow-up gives a decision rule that the swarm request alone does not. As an adaptation, name the reference trait, inspect one representative result, and decide whether to keep it, revise it, or discard the proposal before widening the work. The audio does not verify any worker count or completed run.[29]
 
+14. **Ask for alternatives you can compare, not just more workers.** At [04:26:27–04:27:26 on Dec 19](https://www.twitch.tv/videos/2963322763?t=4h26m27s), the machine transcript has the apparent streamer keep earlier material techniques while asking for a pixel/voxel look and three different prototype builds. Later, he describes a small visual prototype as a reason to keep working on the game before settling the gameplay ([06:04:03–06:04:15](https://www.twitch.tv/videos/2963322763?t=6h4m3s)). Those are spoken intentions, not proof of dispatch or delivered builds.[30] As an adaptation, hold one scene, camera, and interaction constant, vary a named design choice, and review the candidates before merging anything.
+
 ## Short operational recipe
 
 `Reference → user actions → one slice → keep/change → run the check → next correction.`
@@ -43,6 +45,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 - **Dec 15 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2959784436) (`11:22:21`). [transcript](Transcripts/2959784436.md) covers the served Twitch audio and marks uncertain repeated text and mute-labeled intervals. The [Gaming cut](https://www.youtube.com/watch?v=TX7pBc03TPs) corroborates selected speech on its separate clock; it is not a second broadcast or a substitute for the replay.[25][26]
 - **Dec 16 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2960869986) (`08:13:09`). [transcript](Transcripts/2960869986.md) uses the [full Twitch mirror's English automatic captions](https://www.youtube.com/watch?v=E40rOUkFAEs) on the mirror clock. The transcript marks a caption gap and does not reconstruct missing speech.[27][28]
 - **Dec 17 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2961588394) (`10:12:18`). [transcript](Transcripts/2961588394.md) uses the original Twitch audio, marks mute-labeled stretches and uncertain repeated output, and does not reconstruct missing speech.[29]
+- **Dec 19 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2963322763) (`10:40:05`). [transcript](Transcripts/2963322763.md) uses the original Twitch audio and marks mute-labeled intervals and uncertain repeated output.[30] The full [Twitch mirror](https://www.youtube.com/watch?v=z8Dca4WW97s) and [Kick mirror](https://www.youtube.com/watch?v=ZF-fzZ_MNrM) are the same broadcast, and neither advertised speech captions at review.[32][33] The [shorter xQc Gaming cut](https://www.youtube.com/watch?v=ZH6XdXoZdec) has its own clock and was not used to fill any replay gaps.[31]
 - Machine transcripts can mistranscribe names and numbers, conflate chat/TTS and the streamer, or omit speech. Silent actions, typed-but-unspoken prompts, screen contents, hidden tool settings, and private skill files are not recovered. The workflow files are original adaptations.
 
 ## Sources
@@ -69,3 +72,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 [27] https://www.twitch.tv/videos/2960869986
 [28] https://www.youtube.com/watch?v=E40rOUkFAEs
 [29] https://www.twitch.tv/videos/2961588394
+[30] https://www.twitch.tv/videos/2963322763
+[31] https://www.youtube.com/watch?v=ZH6XdXoZdec
+[32] https://www.youtube.com/watch?v=z8Dca4WW97s
+[33] https://www.youtube.com/watch?v=ZF-fzZ_MNrM
