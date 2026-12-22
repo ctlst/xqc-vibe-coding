@@ -26,6 +26,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“Swarm this and make three prototypes.”** At [04:27:13 on Dec 19](https://www.twitch.tv/videos/2963322763?t=4h27m13s), the machine transcript has the apparent streamer tie “swarm this” to three distinct visual prototype builds. Three is a requested deliverable count, not a worker count. The short “swarmed” cue that follows has uncertain attribution and is not proof that any build ran.
 
+- **“Four things in full cook mode.”** At [02:00:39 on the Dec 21 Twitch replay](https://www.twitch.tv/videos/2965387318?t=2h0m39s), the apparent streamer uses “cook mode” in a status update to chat. The [Kick mirror at 02:00:40](https://www.youtube.com/watch?v=xLvPgVLUszY&t=7240s) captions the same phrase. This is a reported activity count, not a verified job list, worker count, or completion claim. See the [Dec 21 transcript](Transcripts/2965387318.md) for coverage and attribution limits.
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”

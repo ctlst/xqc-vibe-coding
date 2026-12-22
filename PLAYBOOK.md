@@ -1,6 +1,6 @@
 # How xQc prompts while vibe coding
 
-Original research notes and a practical adaptation of the Dec 9–19, 2026 streams. [PROMPTS](PROMPTS.md) is the paste-ready version; [SKILL](SKILL.md) is the reusable agent workflow. The examples below cite replay timestamps, not the streamer's hidden system prompts or files.
+Original research notes and a practical adaptation of the Dec 9–21, 2026 streams. [PROMPTS](PROMPTS.md) is the paste-ready version; [SKILL](SKILL.md) is the reusable agent workflow. The examples below cite replay timestamps, not the streamer's hidden system prompts or files.
 
 ## What to copy
 
@@ -28,6 +28,8 @@ Original research notes and a practical adaptation of the Dec 9–19, 2026 strea
 
 14. **Ask for alternatives you can compare, not just more workers.** At [04:26:27–04:27:26 on Dec 19](https://www.twitch.tv/videos/2963322763?t=4h26m27s), the machine transcript has the apparent streamer keep earlier material techniques while asking for a pixel/voxel look and three different prototype builds. Later, he describes a small visual prototype as a reason to keep working on the game before settling the gameplay ([06:04:03–06:04:15](https://www.twitch.tv/videos/2963322763?t=6h4m3s)). Those are spoken intentions, not proof of dispatch or delivered builds.[30] As an adaptation, hold one scene, camera, and interaction constant, vary a named design choice, and review the candidates before merging anything.
 
+15. **Track concurrent jobs by evidence, not by “cook mode.”** At [01:55:20 on Twitch](https://www.twitch.tv/videos/2965387318?t=1h55m20s), the apparent streamer asks to “swarm it” while describing a vibrant visual result. At [02:00:38](https://www.twitch.tv/videos/2965387318?t=2h0m38s), he says four things are in “full cook mode” and discusses starting another task with Codex. The [Kick mirror captions](https://www.youtube.com/watch?v=xLvPgVLUszY&t=7236s) corroborate the “full cook mode” phrase on a separate clock. Neither source proves which jobs started, how many workers were dispatched, or what finished.[34][36] As an adaptation, list each active job by deliverable and mark it requested, started, or verified; open another only if it has an independent scope.
+
 ## Short operational recipe
 
 `Reference → user actions → one slice → keep/change → run the check → next correction.`
@@ -46,6 +48,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 - **Dec 16 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2960869986) (`08:13:09`). [transcript](Transcripts/2960869986.md) uses the [full Twitch mirror's English automatic captions](https://www.youtube.com/watch?v=E40rOUkFAEs) on the mirror clock. The transcript marks a caption gap and does not reconstruct missing speech.[27][28]
 - **Dec 17 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2961588394) (`10:12:18`). [transcript](Transcripts/2961588394.md) uses the original Twitch audio, marks mute-labeled stretches and uncertain repeated output, and does not reconstruct missing speech.[29]
 - **Dec 19 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2963322763) (`10:40:05`). [transcript](Transcripts/2963322763.md) uses the original Twitch audio and marks mute-labeled intervals and uncertain repeated output.[30] The full [Twitch mirror](https://www.youtube.com/watch?v=z8Dca4WW97s) and [Kick mirror](https://www.youtube.com/watch?v=ZF-fzZ_MNrM) are the same broadcast, and neither advertised speech captions at review.[32][33] The [shorter xQc Gaming cut](https://www.youtube.com/watch?v=ZH6XdXoZdec) has its own clock and was not used to fill any replay gaps.[31]
+- **Dec 21 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2965387318) (`04:58:47`). [transcript](Transcripts/2965387318.md) covers the served Twitch audio clock and marks mute-labeled intervals and uncertain output.[34] The [matching Twitch reupload](https://www.youtube.com/watch?v=nqGyxkYs6lM) offered no English speech captions during review. The [Kick reupload](https://www.youtube.com/watch?v=xLvPgVLUszY) is 84 seconds shorter than Twitch; its English automatic captions corroborate selected phrases but were not spliced into the Twitch transcript.[35][36]
 - Machine transcripts can mistranscribe names and numbers, conflate chat/TTS and the streamer, or omit speech. Silent actions, typed-but-unspoken prompts, screen contents, hidden tool settings, and private skill files are not recovered. The workflow files are original adaptations.
 
 ## Sources
@@ -76,3 +79,6 @@ Ask for the behavior and one observable outcome, not a particular implementation
 [31] https://www.youtube.com/watch?v=ZH6XdXoZdec
 [32] https://www.youtube.com/watch?v=z8Dca4WW97s
 [33] https://www.youtube.com/watch?v=ZF-fzZ_MNrM
+[34] https://www.twitch.tv/videos/2965387318
+[35] https://www.youtube.com/watch?v=nqGyxkYs6lM
+[36] https://www.youtube.com/watch?v=xLvPgVLUszY

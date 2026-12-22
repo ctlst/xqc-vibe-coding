@@ -9,6 +9,7 @@ Machine transcripts of public source recordings. Simulcast mirrors and edited cu
 - [Dec 16, 2026 — xQc full Twitch broadcast (YouTube mirror captions)](2960869986.md)
 - [xQc — Dec 17, 2026 Twitch VOD (2961588394)](2961588394.md)
 - [xQc — Dec 19, 2026 Twitch VOD (2963322763)](2963322763.md)
+- [Dec 21, 2026 — xQc Twitch VOD 2965387318](2965387318.md)
 - [Dec 10 — Full Kick stream](DZVgSbvWzcA.md)
 - [xQc explains “swarm” in a Claude-to-Codex handoff](X-2131635631868825607.md)
 - [My AI Roblox Game is Getting GOOD](atwowo-Nebg.md)
