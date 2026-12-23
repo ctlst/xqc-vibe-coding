@@ -28,6 +28,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“Four things in full cook mode.”** At [02:00:39 on the Dec 21 Twitch replay](https://www.twitch.tv/videos/2965387318?t=2h0m39s), the apparent streamer uses “cook mode” in a status update to chat. The [Kick mirror at 02:00:40](https://www.youtube.com/watch?v=xLvPgVLUszY&t=7240s) captions the same phrase. This is a reported activity count, not a verified job list, worker count, or completion claim. See the [Dec 21 transcript](Transcripts/2965387318.md) for coverage and attribution limits.
 
+- **“Don't swarm it” / “one or two agents at a time.”** At [04:04:14–04:04:44 on Dec 22](https://www.twitch.tv/videos/2966164392?t=4h4m14s), the apparent streamer says he stopped the mouse game under reported resource pressure, then asks to resume with a lower concurrency cap. The [Gaming edit at 02:29:40](https://www.youtube.com/watch?v=WkorNij7MKw&t=8980s) corroborates the exchange. The cap is spoken direction, not proof of how many workers ran. See the [Dec 22 transcript](Transcripts/2966164392.md).
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”

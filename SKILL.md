@@ -31,6 +31,8 @@ Do not substitute this workflow for approval, safety checks, deployment review, 
 6. **Use the result to drive the next prompt.** Name what happened; preserve what works; quantize the change when useful. Revert only scoped changes if a pass overbuilt; preserve user edits. Stop before piling on a second unrelated feature.
 7. **Parallelize only disjoint work.** Give workers separate files or interfaces, name one integrator, and verify the combined result. Keep one user-facing conversation for dispatch and reporting. Treat “zerg it” as optional delegation within the same limits, never a literal multiplier. A task with a prerequisite or shared editor stays serial. Prefer one worker when the work is small. Cap concurrent editor or game instances separately from coding workers; reuse known idle clients or serialize tests when resources are constrained. Don't change reasoning budgets, spending, access, or deployment unless asked.
 
+When the editor or test client starts struggling, pause new dispatch, preserve work already in progress, and resume at a lower concurrency limit. Treat a spoken resource estimate as a signal to check, not measured telemetry. The [Dec 22 replay at 04:04:14](https://www.twitch.tv/videos/2966164392?t=4h4m14s) illustrates a request to lower the cap, not a verified worker count.
+
 When comparing prototypes, distinguish alternative count from worker count. Fix the same sample, view, and interaction; vary the design choice named in the brief. Keep candidates separate, test each against the same check, and wait for a selection before merging.
 
 For a control that cycles, specify its initial state, each transition, and the reset or wraparound. Verify the whole cycle separately from its appearance.
