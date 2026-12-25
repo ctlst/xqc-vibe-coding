@@ -30,6 +30,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“Don't swarm it” / “one or two agents at a time.”** At [04:04:14–04:04:44 on Dec 22](https://www.twitch.tv/videos/2966164392?t=4h4m14s), the apparent streamer says he stopped the mouse game under reported resource pressure, then asks to resume with a lower concurrency cap. The [Gaming edit at 02:29:40](https://www.youtube.com/watch?v=WkorNij7MKw&t=8980s) corroborates the exchange. The cap is spoken direction, not proof of how many workers ran. See the [Dec 22 transcript](Transcripts/2966164392.md).
 
+- **“Do that. … And swarm it.”** At [10:12:04–10:12:51 on Dec 24](https://www.twitch.tv/videos/2967923651?t=10h12m4s), the apparent streamer first specifies how the player gets a flashlight and how the dark vent route should feel. Only then does he ask to swarm it. The [Gaming edit](https://www.youtube.com/watch?v=GDSMbldhdA0&t=15932s) corroborates the sequence. The spoken mechanic defines the job; the tag at the end is neither a worker count nor evidence of dispatch. See the [Dec 24 transcript](Transcripts/2967923651.md).
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”

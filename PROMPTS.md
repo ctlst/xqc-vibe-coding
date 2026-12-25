@@ -56,6 +56,8 @@ Adapted from the verbal handoff in [transcript](Transcripts/X-213163563186882560
 When I say “swarm this,” I mean: split this task into independent pieces and delegate only the pieces that can be worked on and checked separately. First tell me the pieces, who owns each, and who integrates them. Keep one conversation as the place I issue tasks and get results; workers return their results to the integrator. If delegation is unavailable or the tasks share an editor or files, say so and work serially. “Zerg it” does not multiply worker or test limits; keep the existing approval and spending limits. Acknowledge the rule now; don’t start work until I give you a task. On the first real run, report which workers actually ran and what the combined check verified.
 ```
 
+For an item-dependent route: “Start a fresh run without [item]. Try [route] and verify [what should be harder or unavailable]. Get [item] through [normal acquisition path], equip it, then repeat the same route and verify [observable difference]. Don't turn a soft incentive into a hard lock unless I asked for one.” This is an adaptation of the [Dec 24 flashlight-and-vents brief](https://www.twitch.tv/videos/2967923651?t=10h12m4s), not a quotation.
+
 ## 7. Keep the xQc-isms
 
 See the [glossary](XQC-ISMS.md) for sourced phrases and an original mock-firing prompt.

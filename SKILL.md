@@ -37,6 +37,8 @@ When comparing prototypes, distinguish alternative count from worker count. Fix 
 
 For a control that cycles, specify its initial state, each transition, and the reset or wraparound. Verify the whole cycle separately from its appearance.
 
+For a route that depends on a new item or ability, test the same route from the starting state and after the normal acquisition step. Specify whether the change makes the route easier or unlocks it outright. Don't call it a hard gate unless the brief calls for one.
+
 For repeated style audits, specify which reference traits to compare, hold the view or fixture constant, and stop at a pass limit or when the checks pass. A reviewer should report the differences it observed. A review loop does not authorize release.
 
 If a user brings shorthand from another coding assistant (for example, “swarm this”), translate it into a trigger, concrete behavior, and a serial fallback. Treat acknowledgment as confirmation of intent only. On first use, verify actual dispatch and the integrated result; don't assume the same capabilities or persistence across tools. See [transcript](Transcripts/X-2131635631868825607.md) for the spoken handoff that motivated this rule.
