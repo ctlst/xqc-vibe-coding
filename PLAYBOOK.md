@@ -34,6 +34,8 @@ Original research notes and a practical adaptation of the Dec 9–24, 2026 strea
 
 17. **Name what the player starts without.** At [10:12:04–10:12:51 on Dec 24](https://www.twitch.tv/videos/2967923651?t=10h12m4s), the apparent streamer asks to remove the starting flashlight, sell it at the vending machine, and keep the vent route dark and awkward to navigate. The [Gaming edit](https://www.youtube.com/watch?v=GDSMbldhdA0&t=15932s) corroborates the exchange on its own clock. The later “swarm it” does not verify dispatch or a working build.[39][42] As an adaptation, test the same route twice: from a fresh start without the item, then after acquiring and equipping it. Distinguish an inconvenient route from a hard gate; the request describes discouraging traversal, not making entry impossible.
 
+18. **Test the input timing, not just the animation.** At [04:58:03–04:59:15 on the Dec 26 Twitch mirror](https://www.youtube.com/watch?v=TlhcBWzXBFk&t=17883s), the apparent streamer describes steering combinations, asks for a slightly bigger jump arc, and says holding jump should not give the maximum jump. The request ends with “swarm it”; the captions establish a requested behavior, not a working implementation or parallel dispatch.[48] As an adaptation, compare an early press, a well-timed press, and a held press from the same starting state, and check the resulting jump heights.
+
 ## Short operational recipe
 
 `Reference → user actions → one slice → keep/change → run the check → next correction.`
@@ -55,6 +57,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 - **Dec 21 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2965387318) (`04:58:47`). [transcript](Transcripts/2965387318.md) covers the served Twitch audio clock and marks mute-labeled intervals and uncertain output.[34] The [matching Twitch reupload](https://www.youtube.com/watch?v=nqGyxkYs6lM) offered no English speech captions during review. The [Kick reupload](https://www.youtube.com/watch?v=xLvPgVLUszY) is 84 seconds shorter than Twitch; its English automatic captions corroborate selected phrases but were not spliced into the Twitch transcript.[35][36]
 - **Dec 22 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2966164392) (`10:41:21`). [transcript](Transcripts/2966164392.md) covers the served Twitch audio clock and marks mute-labeled stretches, long cue gaps, and uncertain output.[37] The [shorter Gaming edit](https://www.youtube.com/watch?v=WkorNij7MKw) corroborates one exchange on its own clock, not the entire replay.[38]
 - **Dec 24 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2967923651) (`10:26:46`). [transcript](Transcripts/2967923651.md) covers the served Twitch audio clock and marks mute-labeled stretches, long cue gaps, and uncertain output.[39] Neither full YouTube mirror advertised speech captions at review.[40][41] The shorter Gaming edit corroborates selected lines only; no captions were spliced in.[42]
+- **Dec 26 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2969723826) (`09:05:45`). [transcript](Transcripts/2969723826.md) uses the [full Twitch mirror’s English automatic captions](https://www.youtube.com/watch?v=TlhcBWzXBFk) on the mirror clock. The final cue ends 83 seconds before the replay boundary. The shorter [Kick mirror](https://www.youtube.com/watch?v=G3O0k4MILH0) carries nearly identical caption text and is not independent corroboration.[43][44][45]
 - Machine transcripts can mistranscribe names and numbers, conflate chat/TTS and the streamer, or omit speech. Silent actions, typed-but-unspoken prompts, screen contents, hidden tool settings, and private skill files are not recovered. The workflow files are original adaptations.
 
 ## Sources
@@ -94,3 +97,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 [40] https://www.youtube.com/watch?v=Wi7ohVGF1eE
 [41] https://www.youtube.com/watch?v=QZ_0DTrtIBw
 [42] https://www.youtube.com/watch?v=GDSMbldhdA0
+[43] https://www.twitch.tv/videos/2969723826
+[44] https://www.youtube.com/watch?v=TlhcBWzXBFk
+[45] https://www.youtube.com/watch?v=G3O0k4MILH0
+[48] https://www.youtube.com/watch?v=TlhcBWzXBFk&t=17883s

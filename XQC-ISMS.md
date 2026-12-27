@@ -32,6 +32,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“Do that. … And swarm it.”** At [10:12:04–10:12:51 on Dec 24](https://www.twitch.tv/videos/2967923651?t=10h12m4s), the apparent streamer first specifies how the player gets a flashlight and how the dark vent route should feel. Only then does he ask to swarm it. The [Gaming edit](https://www.youtube.com/watch?v=GDSMbldhdA0&t=15932s) corroborates the sequence. The spoken mechanic defines the job; the tag at the end is neither a worker count nor evidence of dispatch. See the [Dec 24 transcript](Transcripts/2967923651.md).
 
+- **“Mega swarm. Swarm. Swarm. Swarm.”** At [00:31:55 on the Dec 26 Twitch mirror](https://www.youtube.com/watch?v=TlhcBWzXBFk&t=1915s), the automatic captions show the apparent streamer escalating the phrase into exaggerated hardware talk. That language is not an instruction to remove limits or a report of jobs actually running. The later [jump-timing request](https://www.youtube.com/watch?v=TlhcBWzXBFk&t=17883s) is a useful contrast: the input behavior is specific; “swarm it” at the end still does not verify execution. See the [Dec 26 transcript](Transcripts/2969723826.md).
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”
