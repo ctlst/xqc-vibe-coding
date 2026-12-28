@@ -32,6 +32,8 @@ At 01:34:21, a playtest exposes a practical problem: the active house is not obv
 
 The Dec 15 feeding UI revision at [01:37:35](https://www.twitch.tv/videos/2959784436?t=1h37m35s) gives two separable requirements: a notebook-like look and a food/water control that cycles through half, full, and empty. The sequence also appears in the [Gaming cut at 00:10:50](https://www.youtube.com/watch?v=TX7pBc03TPs&t=650s). The wraparound is a useful regression test; the recording excerpt establishes what he asked for, not whether the build passed it.[9][10]
 
+In the [Dec 27 Twitch replay at 06:21:52](https://www.twitch.tv/videos/2970555268?t=6h21m52s), the apparent streamer asks for a catalog that lets him click through sounds one at a time rather than review one combined file. The result he wants is a way to judge each candidate, not simply more candidates. The passage shows the correction, not whether a working catalog was delivered. See [transcript](Transcripts/2970555268.md) for the timed machine transcript.
+
 ### 6. “Swarm” is shorthand for worker delegation, not a magic prompt
 
 In the 52-second X clip, he describes what “swarm” means in his Claude workflow, explicitly maps the phrase to subagents for the new assistant, then asks if it understood. This tells us he builds a conversational vocabulary across tools. It does not tell us what private Claude instructions exist, how many workers he uses, how tasks are assigned, whether Codex launched workers, or whether the rule persisted. The screen notes and audible transcript are separate; an overlay is not proof of a typed prompt.[5]

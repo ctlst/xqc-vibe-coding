@@ -34,6 +34,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“Mega swarm. Swarm. Swarm. Swarm.”** At [00:31:55 on the Dec 26 Twitch mirror](https://www.youtube.com/watch?v=TlhcBWzXBFk&t=1915s), the automatic captions show the apparent streamer escalating the phrase into exaggerated hardware talk. That language is not an instruction to remove limits or a report of jobs actually running. The later [jump-timing request](https://www.youtube.com/watch?v=TlhcBWzXBFk&t=17883s) is a useful contrast: the input behavior is specific; “swarm it” at the end still does not verify execution. See the [Dec 26 transcript](Transcripts/2969723826.md).
 
+- **“Zerg it hard” / “click on them one at a time.”** At [06:21:30 on Dec 27](https://www.twitch.tv/videos/2970555268?t=6h21m30s), the subscription-style greeting with “zerg it hard” reads as chat/TTS, not a confirmed instruction from the streamer.[54] At [06:21:52](https://www.twitch.tv/videos/2970555268?t=6h21m52s), the apparent streamer asks for a catalog that lets him audition individual sounds.[53] The second line describes a review interface, not a worker limit. Neither line verifies dispatch or implementation. See the [Dec 27 transcript](Transcripts/2970555268.md).
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”
@@ -46,3 +48,5 @@ In an actual skill, **fired** should stop or redirect the current work, never im
 [3] https://www.youtube.com/watch?v=9Ua34HrWjXc
 [4] https://www.twitch.tv/videos/2959784436
 [5] https://www.youtube.com/watch?v=E40rOUkFAEs
+[53] https://www.twitch.tv/videos/2970555268?t=6h21m52s
+[54] https://www.twitch.tv/videos/2970555268?t=6h21m30s

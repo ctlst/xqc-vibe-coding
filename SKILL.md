@@ -37,6 +37,8 @@ When comparing prototypes, distinguish alternative count from worker count. Fix 
 
 For a control that cycles, specify its initial state, each transition, and the reset or wraparound. Verify the whole cycle separately from its appearance.
 
+When the user must choose among generated sounds, give each candidate a stable label and an individual audition control instead of delivering only a combined playback file. Test that switching candidates plays the selected sound without overlap. Keep the candidates separate until the user chooses.
+
 For a route that depends on a new item or ability, test the same route from the starting state and after the normal acquisition step. Specify whether the change makes the route easier or unlocks it outright. Don't call it a hard gate unless the brief calls for one.
 
 For repeated style audits, specify which reference traits to compare, hold the view or fixture constant, and stop at a pass limit or when the checks pass. A reviewer should report the differences it observed. A review loop does not authorize release.

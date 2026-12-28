@@ -48,6 +48,8 @@ For a reference-driven polish pass: “Compare [specific traits] in [same view o
 
 For a prototype comparison: “Make [number] distinct alternatives for [one design choice]. Keep [same scene, camera, and interaction] fixed. Give each alternative an isolated edit scope. Show the result of the same check for each and tell me the trade-offs. If they share an editor, test them serially. Don't merge any variant until I pick one.” This is an adaptation of the Dec 19 comparison idea, not a recovered prompt.
 
+For an audio comparison: “Put the candidate sounds in a review catalog with one labeled play control per sound. Let me switch from [option A] to [option B] without playing both. Verify that each control selects the matching sound. Keep the candidates unmerged until I choose.” This is an adaptation of the [Dec 27 catalog request](https://www.twitch.tv/videos/2970555268?t=6h21m52s), not a quotation.
+
 ## 6. Port a shorthand command to another coding assistant
 
 Adapted from the verbal handoff in [transcript](Transcripts/X-2131635631868825607.md), not a recovered prompt.

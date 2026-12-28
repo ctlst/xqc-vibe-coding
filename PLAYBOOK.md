@@ -36,6 +36,8 @@ Original research notes and a practical adaptation of the Dec 9–24, 2026 strea
 
 18. **Test the input timing, not just the animation.** At [04:58:03–04:59:15 on the Dec 26 Twitch mirror](https://www.youtube.com/watch?v=TlhcBWzXBFk&t=17883s), the apparent streamer describes steering combinations, asks for a slightly bigger jump arc, and says holding jump should not give the maximum jump. The request ends with “swarm it”; the captions establish a requested behavior, not a working implementation or parallel dispatch.[48] As an adaptation, compare an early press, a well-timed press, and a held press from the same starting state, and check the resulting jump heights.
 
+19. **Make generated alternatives individually reviewable.** At [06:21:52–06:22:20 on Dec 27](https://www.twitch.tv/videos/2970555268?t=6h21m52s), the apparent streamer asks for an audio catalog he can click through one sound at a time and objects to reviewing them as one combined file. The machine transcript gives inconsistent counts; the usable constraint is individual audition, not a specific asset count.[53] As an adaptation, give each option a stable label and a separate preview control. Test that selecting one plays only that option. Don't treat the request as proof that the catalog was built.
+
 ## Short operational recipe
 
 `Reference → user actions → one slice → keep/change → run the check → next correction.`
@@ -58,6 +60,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 - **Dec 22 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2966164392) (`10:41:21`). [transcript](Transcripts/2966164392.md) covers the served Twitch audio clock and marks mute-labeled stretches, long cue gaps, and uncertain output.[37] The [shorter Gaming edit](https://www.youtube.com/watch?v=WkorNij7MKw) corroborates one exchange on its own clock, not the entire replay.[38]
 - **Dec 24 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2967923651) (`10:26:46`). [transcript](Transcripts/2967923651.md) covers the served Twitch audio clock and marks mute-labeled stretches, long cue gaps, and uncertain output.[39] Neither full YouTube mirror advertised speech captions at review.[40][41] The shorter Gaming edit corroborates selected lines only; no captions were spliced in.[42]
 - **Dec 26 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2969723826) (`09:05:45`). [transcript](Transcripts/2969723826.md) uses the [full Twitch mirror’s English automatic captions](https://www.youtube.com/watch?v=TlhcBWzXBFk) on the mirror clock. The final cue ends 83 seconds before the replay boundary. The shorter [Kick mirror](https://www.youtube.com/watch?v=G3O0k4MILH0) carries nearly identical caption text and is not independent corroboration.[43][44][45]
+- **Dec 27 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2970555268) (`10:27:46`). [transcript](Transcripts/2970555268.md) uses the original Twitch audio and marks mute labels, cue gaps, and withheld material.[49] Neither the [full Twitch mirror](https://www.youtube.com/watch?v=swPjc3BJvRo) nor the [full Kick mirror](https://www.youtube.com/watch?v=lk-zb3EYHkw) advertised timed English captions at review.[51][52]
 - Machine transcripts can mistranscribe names and numbers, conflate chat/TTS and the streamer, or omit speech. Silent actions, typed-but-unspoken prompts, screen contents, hidden tool settings, and private skill files are not recovered. The workflow files are original adaptations.
 
 ## Sources
@@ -101,3 +104,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 [44] https://www.youtube.com/watch?v=TlhcBWzXBFk
 [45] https://www.youtube.com/watch?v=G3O0k4MILH0
 [48] https://www.youtube.com/watch?v=TlhcBWzXBFk&t=17883s
+[49] https://www.twitch.tv/videos/2970555268
+[51] https://www.youtube.com/watch?v=swPjc3BJvRo
+[52] https://www.youtube.com/watch?v=lk-zb3EYHkw
+[53] https://www.twitch.tv/videos/2970555268?t=6h21m52s
