@@ -50,6 +50,8 @@ For a prototype comparison: “Make [number] distinct alternatives for [one desi
 
 For an audio comparison: “Put the candidate sounds in a review catalog with one labeled play control per sound. Let me switch from [option A] to [option B] without playing both. Verify that each control selects the matching sound. Keep the candidates unmerged until I choose.” This is an adaptation of the [Dec 27 catalog request](https://www.twitch.tv/videos/2970555268?t=6h21m52s), not a quotation.
 
+For a first-run playtest: “Use the current build as-is. Start from a fresh save with no hints. Tell me what you think the goal is, what you tried first, and where you stopped making progress. Don't edit the build during the test; propose one fix afterward.” This adapts the [Dec 29 playtest question](https://www.twitch.tv/videos/2972581237?t=10h22m35s); the fresh save and no-edit rule are additions.
+
 ## 6. Port a shorthand command to another coding assistant
 
 Adapted from the verbal handoff in [transcript](Transcripts/X-2131635631868825607.md), not a recovered prompt.

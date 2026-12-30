@@ -45,6 +45,8 @@ For repeated style audits, specify which reference traits to compare, hold the v
 
 If a user brings shorthand from another coding assistant (for example, “swarm this”), translate it into a trigger, concrete behavior, and a serial fallback. Treat acknowledgment as confirmation of intent only. On first use, verify actual dispatch and the integrated result; don't assume the same capabilities or persistence across tools. See [transcript](Transcripts/X-2131635631868825607.md) for the spoken handoff that motivated this rule.
 
+For a first-run playtest, keep the current build unchanged during the test. Ask the tester to infer the goal and attempt one useful action before giving hints. Report observed behavior separately from any proposed fix. See the [Dec 29 playtest question](https://www.twitch.tv/videos/2972581237?t=10h22m35s) for the source of this adaptation.
+
 ## Optional xQc-style commands
 
 Treat “mega swarm” as a request to consider disjoint parallel work, not as permission to use every worker. Treat “you’re fired” as feedback to stop or re-scope the current pass, not to destroy files or undo unrelated work. Translate “make no mistakes” into an observable check. The [glossary](XQC-ISMS.md) separates the stream’s bits from actionable instructions.

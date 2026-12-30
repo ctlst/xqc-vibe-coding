@@ -38,6 +38,10 @@ Original research notes and a practical adaptation of the Dec 9–24, 2026 strea
 
 19. **Make generated alternatives individually reviewable.** At [06:21:52–06:22:20 on Dec 27](https://www.twitch.tv/videos/2970555268?t=6h21m52s), the apparent streamer asks for an audio catalog he can click through one sound at a time and objects to reviewing them as one combined file. The machine transcript gives inconsistent counts; the usable constraint is individual audition, not a specific asset count.[53] As an adaptation, give each option a stable label and a separate preview control. Test that selecting one plays only that option. Don't treat the request as proof that the catalog was built.
 
+20. **Test the view from spawn before expanding the map.** At [01:57:57 on Dec 29](https://www.twitch.tv/videos/2972581237?t=1h57m57s), the apparent streamer objects that the whole map is visible from spawn, then says he is building the town one thing at a time. The [Gaming edit](https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=832s) corroborates the pacing line on its own clock.[58][59] As an adaptation, compare the same spawn view before and after a single sightline change; defer new districts until that check passes.
+
+21. **Ask a fresh playtester what game they just played.** At [10:22:35 on Dec 29](https://www.twitch.tv/videos/2972581237?t=10h22m35s), the apparent streamer asks for a playtest and an explanation of what the game is about. The [Gaming edit](https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=17549s) corroborates the question, not a test result.[64][65] As an adaptation, have the tester describe the goal, first useful action, and where they got stuck before giving hints or changing the baseline build.
+
 ## Short operational recipe
 
 `Reference → user actions → one slice → keep/change → run the check → next correction.`
@@ -61,6 +65,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 - **Dec 24 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2967923651) (`10:26:46`). [transcript](Transcripts/2967923651.md) covers the served Twitch audio clock and marks mute-labeled stretches, long cue gaps, and uncertain output.[39] Neither full YouTube mirror advertised speech captions at review.[40][41] The shorter Gaming edit corroborates selected lines only; no captions were spliced in.[42]
 - **Dec 26 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2969723826) (`09:05:45`). [transcript](Transcripts/2969723826.md) uses the [full Twitch mirror’s English automatic captions](https://www.youtube.com/watch?v=TlhcBWzXBFk) on the mirror clock. The final cue ends 83 seconds before the replay boundary. The shorter [Kick mirror](https://www.youtube.com/watch?v=G3O0k4MILH0) carries nearly identical caption text and is not independent corroboration.[43][44][45]
 - **Dec 27 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2970555268) (`10:27:46`). [transcript](Transcripts/2970555268.md) uses the original Twitch audio and marks mute labels, cue gaps, and withheld material.[49] Neither the [full Twitch mirror](https://www.youtube.com/watch?v=swPjc3BJvRo) nor the [full Kick mirror](https://www.youtube.com/watch?v=lk-zb3EYHkw) advertised timed English captions at review.[51][52]
+- **Dec 29 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2972581237) (`10:48:32`). [transcript](Transcripts/2972581237.md) covers all served Twitch audio slices and marks mute labels, cue gaps, and withheld material. Neither full YouTube mirror advertised speech captions.[55][56][57] The Gaming edit corroborates selected lines on a separate clock; no captions were spliced in.[59][65]
 - Machine transcripts can mistranscribe names and numbers, conflate chat/TTS and the streamer, or omit speech. Silent actions, typed-but-unspoken prompts, screen contents, hidden tool settings, and private skill files are not recovered. The workflow files are original adaptations.
 
 ## Sources
@@ -108,3 +113,10 @@ Ask for the behavior and one observable outcome, not a particular implementation
 [51] https://www.youtube.com/watch?v=swPjc3BJvRo
 [52] https://www.youtube.com/watch?v=lk-zb3EYHkw
 [53] https://www.twitch.tv/videos/2970555268?t=6h21m52s
+[55] https://www.twitch.tv/videos/2972581237
+[56] https://www.youtube.com/watch?v=yiHar3Kg62E
+[57] https://www.youtube.com/watch?v=AMZeCSBy-DM
+[58] https://www.twitch.tv/videos/2972581237?t=1h57m57s
+[59] https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=832s
+[64] https://www.twitch.tv/videos/2972581237?t=10h22m35s
+[65] https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=17549s

@@ -34,6 +34,8 @@ The Dec 15 feeding UI revision at [01:37:35](https://www.twitch.tv/videos/295978
 
 In the [Dec 27 Twitch replay at 06:21:52](https://www.twitch.tv/videos/2970555268?t=6h21m52s), the apparent streamer asks for a catalog that lets him click through sounds one at a time rather than review one combined file. The result he wants is a way to judge each candidate, not simply more candidates. The passage shows the correction, not whether a working catalog was delivered. See [transcript](Transcripts/2970555268.md) for the timed machine transcript.
 
+In the [Dec 29 Twitch replay at 10:22:35](https://www.twitch.tv/videos/2972581237?t=10h22m35s), the apparent streamer asks a playtester to explain what the game is about. The [Gaming edit at 04:52:29](https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=17549s) corroborates that question on a different clock. A tester's unaided answer could show whether the build communicates its goal, but neither recording establishes that such a test ran. See [transcript](Transcripts/2972581237.md).
+
 ### 6. “Swarm” is shorthand for worker delegation, not a magic prompt
 
 In the 52-second X clip, he describes what “swarm” means in his Claude workflow, explicitly maps the phrase to subagents for the new assistant, then asks if it understood. This tells us he builds a conversational vocabulary across tools. It does not tell us what private Claude instructions exist, how many workers he uses, how tasks are assigned, whether Codex launched workers, or whether the rule persisted. The screen notes and audible transcript are separate; an overlay is not proof of a typed prompt.[5]

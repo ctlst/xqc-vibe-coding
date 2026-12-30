@@ -14,13 +14,13 @@ The source material is chaotic on purpose. This glossary preserves the words and
 - **“We're going cook mode.”** Matching dialogue in the [Dec 11 Kick mirror, 06:47:20](https://www.youtube.com/watch?v=yLdvRbVcCLs&t=24440s) and the [Twitch replay, 06:47:44](https://www.twitch.tv/videos/2956082200?t=6h47m44s) places the earlier handoff clip in this broadcast. The Kick captions then mark replies as a different voice, apparently the assistant; “Understood” still does not verify dispatch or persistence.
 - **“You're fired. No, you're rehired.”** In the [Dec 11 engine-sound pass, 04:32:32](https://www.youtube.com/watch?v=yLdvRbVcCLs&t=16352s), xQc immediately walks the joke back and asks for another sound. The actionable request is the sound change, not deletion, termination, or a rollback.
 
-- **“Zerg it.”** At [01:59:23 on Twitch](https://www.twitch.tv/videos/2957890644?t=1h59m23s), xQc describes “zerg it” as “swarming times 10”; the [Gaming edit at 00:36:04](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2164s) carries the same dialogue. That's his spoken shorthand, not evidence of a tenfold worker count or speedup.[1][3]
-- **“Cook with the mega swarm” / “melt some CPUs.”** In the Dec 13 game brief, the apparent streamer asks for broad delegation, then follows with exaggerated CPU banter at [09:24:11–09:24:21](https://www.twitch.tv/videos/2957890644?t=9h24m11s). A later “you're fired anyway” line at [10:46:12](https://www.twitch.tv/videos/2957890644?t=10h46m12s) is part of a riff asking for new concepts. Neither is an instruction to damage hardware, drop safeguards, or terminate unrelated work.[1][3]
-- **“Make no mistakes.”** At [00:19:56 on Dec 13](https://www.twitch.tv/videos/2957890644?t=0h19m56s), the machine transcript has the apparent streamer append it to a broad Roblox request. The phrase still supplies no acceptance test.[1]
+- **“Zerg it.”** At [01:59:23 on Twitch](https://www.twitch.tv/videos/2957890644?t=1h59m23s), xQc describes “zerg it” as “swarming times 10”; the [Gaming edit at 00:36:04](https://www.youtube.com/watch?v=9Ua34HrWjXc&t=2164s) carries the same dialogue. That's his spoken shorthand, not evidence of a tenfold worker count or speedup.[22][24]
+- **“Cook with the mega swarm” / “melt some CPUs.”** In the Dec 13 game brief, the apparent streamer asks for broad delegation, then follows with exaggerated CPU banter at [09:24:11–09:24:21](https://www.twitch.tv/videos/2957890644?t=9h24m11s). A later “you're fired anyway” line at [10:46:12](https://www.twitch.tv/videos/2957890644?t=10h46m12s) is part of a riff asking for new concepts. Neither is an instruction to damage hardware, drop safeguards, or terminate unrelated work.[22][24]
+- **“Make no mistakes.”** At [00:19:56 on Dec 13](https://www.twitch.tv/videos/2957890644?t=0h19m56s), the machine transcript has the apparent streamer append it to a broad Roblox request. The phrase still supplies no acceptance test.[22]
 
-- **“Zerg it” with a spoken cap.** At [08:27:05–08:27:19 on Dec 15](https://www.twitch.tv/videos/2959784436?t=8h27m5s), the machine transcript has the apparent streamer repeat “times ten” and then say “128 total for this project.” This is a stated request in context, not a measurement of workers launched, an assistant confirmation, or a recommended limit.[4]
+- **“Zerg it” with a spoken cap.** At [08:27:05–08:27:19 on Dec 15](https://www.twitch.tv/videos/2959784436?t=8h27m5s), the machine transcript has the apparent streamer repeat “times ten” and then say “128 total for this project.” This is a stated request in context, not a measurement of workers launched, an assistant confirmation, or a recommended limit.[25]
 
-- **“Super duper swarm” / “zerg it heavy.”** At [02:54:16 on the Dec 16 mirror](https://www.youtube.com/watch?v=E40rOUkFAEs&t=10456s), the apparent streamer uses these phrases after asking for repeated style audits against a reference. They signal emphasis in the spoken brief, not a named mode, proof of agent dispatch, or permission to run an unbounded loop.[5]
+- **“Super duper swarm” / “zerg it heavy.”** At [02:54:16 on the Dec 16 mirror](https://www.youtube.com/watch?v=E40rOUkFAEs&t=10456s), the apparent streamer uses these phrases after asking for repeated style audits against a reference. They signal emphasis in the spoken brief, not a named mode, proof of agent dispatch, or permission to run an unbounded loop.[28]
 
 - **“Super swarm” / “mega swarm” / “make no mistakes, please.”** At [04:18:16–04:18:43 on Dec 17](https://www.twitch.tv/videos/2961588394?t=4h18m16s), the machine transcript has the apparent streamer ask for a “super swarm,” say “make no mistakes, please,” then explain what he would revise versus discard. The apparent streamer uses “mega swarm” again at [08:56:08](https://www.twitch.tv/videos/2961588394?t=8h56m8s). These are spoken cues for emphasis, not proof of dispatch, an agreed worker limit, or acceptance criteria on their own. See the [Dec 17 transcript](Transcripts/2961588394.md) for timing and speaker uncertainty.
 
@@ -36,6 +36,10 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“Zerg it hard” / “click on them one at a time.”** At [06:21:30 on Dec 27](https://www.twitch.tv/videos/2970555268?t=6h21m30s), the subscription-style greeting with “zerg it hard” reads as chat/TTS, not a confirmed instruction from the streamer.[54] At [06:21:52](https://www.twitch.tv/videos/2970555268?t=6h21m52s), the apparent streamer asks for a catalog that lets him audition individual sounds.[53] The second line describes a review interface, not a worker limit. Neither line verifies dispatch or implementation. See the [Dec 27 transcript](Transcripts/2970555268.md).
 
+- **“Swarm this process with the subagents.”** At [09:35:57 on Dec 29](https://www.twitch.tv/videos/2972581237?t=9h35m57s), the machine transcript explicitly links the shorthand to subagents. The [Gaming edit at 04:13:27](https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=15207s) corroborates the start of that request.[60][61] This records a request, not a dispatch receipt or a worker count.
+
+- **“You're fired.”** At [06:58:06 on Dec 29](https://www.twitch.tv/videos/2972581237?t=6h58m6s), the line appears between a request to research historical currency and continued talk about the same topic; the [Gaming edit at 03:15:02](https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=11702s) captions the phrase too.[62][63] Neither establishes a real firing, a stopped agent, or permission to undo work. See the [Dec 29 transcript](Transcripts/2972581237.md) for speaker uncertainty.
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”
@@ -44,9 +48,13 @@ In an actual skill, **fired** should stop or redirect the current work, never im
 
 ## Sources
 
-[1] https://www.twitch.tv/videos/2957890644
-[3] https://www.youtube.com/watch?v=9Ua34HrWjXc
-[4] https://www.twitch.tv/videos/2959784436
-[5] https://www.youtube.com/watch?v=E40rOUkFAEs
+[22] https://www.twitch.tv/videos/2957890644
+[24] https://www.youtube.com/watch?v=9Ua34HrWjXc
+[25] https://www.twitch.tv/videos/2959784436
+[28] https://www.youtube.com/watch?v=E40rOUkFAEs
 [53] https://www.twitch.tv/videos/2970555268?t=6h21m52s
 [54] https://www.twitch.tv/videos/2970555268?t=6h21m30s
+[60] https://www.twitch.tv/videos/2972581237?t=9h35m57s
+[61] https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=15207s
+[62] https://www.twitch.tv/videos/2972581237?t=6h58m6s
+[63] https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=11702s
