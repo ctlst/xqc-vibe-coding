@@ -55,6 +55,7 @@ At [04:26:27–04:27:26 on Dec 19](https://www.twitch.tv/videos/2963322763?t=4h2
 - **Unstable scope:** He sets strong exclusions, then sometimes changes direction or gives the same pass more systems. Make changes to scope explicit so the agent knows what to finish, what to defer, and what is no longer wanted.[1][2]
 - **Coordination and cost are not verified:** The sources show him talking about token usage and test contention, not actual invoices, task traces, performance measurements, or comparative success rates. Caps, ownership, and an integrated test are safeguards to add, not rules he is proven to follow.[2][4][5]
 - **Parallel coding and parallel testing are different decisions:** On the Dec 11 replay at [01:36:09](https://www.youtube.com/watch?v=yLdvRbVcCLs&t=5769s), xQc keeps the swarm request but scales back the proposed number of game instances. Use that distinction to give work and tests separate limits instead of assuming more workers require more game clients.[6]
+- **A remote worker isn't a playable handoff:** On Dec 31 at [05:11:13](https://www.twitch.tv/videos/2974282403?t=5h11m13s) the speakers discuss cloud-side playtesting and where the game would actually run. At [07:24:11](https://www.twitch.tv/videos/2974282403?t=7h24m11s) the apparent streamer asks how to play and then narrows the goal to trying the mechanic and enemy. These exchanges aren't evidence that a cloud playtest ran. The reusable lesson is to ask for a build the player can launch as well as a specific check, not just a worker's acknowledgment. See [transcript](Transcripts/2974282403.md).[12][13]
 - **The corpus has limits:** The Dec 10 replay files are simulcast mirrors; edits are not independent confirmation. The spoken handoff in the X clip matches the Dec 11 replay at [06:46:50–06:47:29](https://www.youtube.com/watch?v=yLdvRbVcCLs&t=24410s); that identifies the passage, not the clip's exact frame boundary. Captions can confuse streamer, chat/TTS and assistant, and omit material never spoken. None of these files establishes code quality, security, or production readiness.[5][6]
 
 ## What each Markdown file is for
@@ -83,3 +84,5 @@ For a correction: **“I did X. It did Y. I wanted Z. Keep A. Fix only B. Show m
 [9] https://www.twitch.tv/videos/2959784436
 [10] https://www.youtube.com/watch?v=TX7pBc03TPs
 [11] https://www.youtube.com/watch?v=E40rOUkFAEs
+[12] https://www.twitch.tv/videos/2974282403?t=5h11m13s
+[13] https://www.twitch.tv/videos/2974282403?t=7h24m11s

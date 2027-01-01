@@ -52,6 +52,8 @@ For an audio comparison: “Put the candidate sounds in a review catalog with on
 
 For a first-run playtest: “Use the current build as-is. Start from a fresh save with no hints. Tell me what you think the goal is, what you tried first, and where you stopped making progress. Don't edit the build during the test; propose one fix afterward.” This adapts the [Dec 29 playtest question](https://www.twitch.tv/videos/2972581237?t=10h22m35s); the fresh save and no-edit rule are additions.
 
+For a playable handoff: “Give me the launch steps for the target device and one way to encounter the new mechanic. Tell me what you actually tested, where you ran it, and what I still need to verify.” This is an adaptation of the [Dec 31 request to try the mechanic](https://www.twitch.tv/videos/2974282403?t=7h24m11s), not a transcript of a prompt.
+
 ## 6. Port a shorthand command to another coding assistant
 
 Adapted from the verbal handoff in [transcript](Transcripts/X-2131635631868825607.md), not a recovered prompt.

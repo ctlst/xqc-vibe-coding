@@ -47,6 +47,8 @@ If a user brings shorthand from another coding assistant (for example, “swarm 
 
 For a first-run playtest, keep the current build unchanged during the test. Ask the tester to infer the goal and attempt one useful action before giving hints. Report observed behavior separately from any proposed fix. See the [Dec 29 playtest question](https://www.twitch.tv/videos/2972581237?t=10h22m35s) for the source of this adaptation.
 
+For a playable handoff, identify the target device, give launch steps and one action that exercises the requested mechanic, and separate what you ran from what the player still needs to verify. A remote worker's reply doesn't establish that the build starts on the player's device.
+
 ## Optional xQc-style commands
 
 Treat “mega swarm” as a request to consider disjoint parallel work, not as permission to use every worker. Treat “you’re fired” as feedback to stop or re-scope the current pass, not to destroy files or undo unrelated work. Translate “make no mistakes” into an observable check. The [glossary](XQC-ISMS.md) separates the stream’s bits from actionable instructions.

@@ -40,6 +40,8 @@ The source material is chaotic on purpose. This glossary preserves the words and
 
 - **“You're fired.”** At [06:58:06 on Dec 29](https://www.twitch.tv/videos/2972581237?t=6h58m6s), the line appears between a request to research historical currency and continued talk about the same topic; the [Gaming edit at 03:15:02](https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=11702s) captions the phrase too.[62][63] Neither establishes a real firing, a stopped agent, or permission to undo work. See the [Dec 29 transcript](Transcripts/2972581237.md) for speaker uncertainty.
 
+- **“Swarm 1000 agents.”** At [05:29:05 on Dec 31](https://www.twitch.tv/videos/2974282403?t=5h29m5s), the apparent streamer repeats a large requested agent count and immediately asks whether the work would run away from his own computer.[73] Earlier, in a conversation with multiple voices at [04:51:12](https://www.twitch.tv/videos/2974282403?t=4h51m12s), participants contrast what they call swarming with local machine limits; the [Gaming edit](https://www.youtube.com/watch?v=gT-8Pbhpj9s&t=8543s) carries similar dialogue.[68][69] This is stream banter and a request, not an observed worker count, a verified product capability, or a concurrency recommendation. The [Dec 31 transcript](Transcripts/2974282403.md) is not speaker-diarized; don't attribute every response to xQc or an agent.
+
 ## Keep the voice, give it a job
 
 *Original adaptation, not a quotation:* “Hold it. You're fired **from this pass**. Keep the map; that lighting is cooked. Go back to the last good lighting and change only the streetlights. If I say mega swarm, split the independent checks, not the shared editor. Make no mistakes: show me the before and after from the same camera.”
@@ -58,3 +60,6 @@ In an actual skill, **fired** should stop or redirect the current work, never im
 [61] https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=15207s
 [62] https://www.twitch.tv/videos/2972581237?t=6h58m6s
 [63] https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=11702s
+[68] https://www.twitch.tv/videos/2974282403?t=4h51m12s
+[69] https://www.youtube.com/watch?v=gT-8Pbhpj9s&t=8543s
+[73] https://www.twitch.tv/videos/2974282403?t=5h29m5s

@@ -1,6 +1,6 @@
 # How xQc prompts while vibe coding
 
-Original research notes and a practical adaptation of the Dec 9–24, 2026 streams. [PROMPTS](PROMPTS.md) is the paste-ready version; [SKILL](SKILL.md) is the reusable agent workflow. The examples below cite replay timestamps, not the streamer's hidden system prompts or files.
+Original research notes and a practical adaptation of the Dec 9–31, 2026 streams. [PROMPTS](PROMPTS.md) is the paste-ready version; [SKILL](SKILL.md) is the reusable agent workflow. The examples below cite replay timestamps, not the streamer's hidden system prompts or files.
 
 ## What to copy
 
@@ -42,6 +42,8 @@ Original research notes and a practical adaptation of the Dec 9–24, 2026 strea
 
 21. **Ask a fresh playtester what game they just played.** At [10:22:35 on Dec 29](https://www.twitch.tv/videos/2972581237?t=10h22m35s), the apparent streamer asks for a playtest and an explanation of what the game is about. The [Gaming edit](https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=17549s) corroborates the question, not a test result.[64][65] As an adaptation, have the tester describe the goal, first useful action, and where they got stuck before giving hints or changing the baseline build.
 
+22. **Separate an agent-side test from a build the player can launch.** At [05:11:13 on Dec 31](https://www.twitch.tv/videos/2974282403?t=5h11m13s), participants discuss whether cloud agents can playtest a game and where the game runs. The [Gaming edit](https://www.youtube.com/watch?v=gT-8Pbhpj9s&t=9730s) captions the same question; it does not establish that a cloud playtest ran.[70][71] Later, at [07:24:11](https://www.twitch.tv/videos/2974282403?t=7h24m11s), the apparent streamer asks how to play and says he wants to try the mechanic and enemy.[72] As an adaptation, state the target device, give the launch steps, and report separately what the agent actually tested and what the player can reproduce.
+
 ## Short operational recipe
 
 `Reference → user actions → one slice → keep/change → run the check → next correction.`
@@ -66,6 +68,7 @@ Ask for the behavior and one observable outcome, not a particular implementation
 - **Dec 26 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2969723826) (`09:05:45`). [transcript](Transcripts/2969723826.md) uses the [full Twitch mirror’s English automatic captions](https://www.youtube.com/watch?v=TlhcBWzXBFk) on the mirror clock. The final cue ends 83 seconds before the replay boundary. The shorter [Kick mirror](https://www.youtube.com/watch?v=G3O0k4MILH0) carries nearly identical caption text and is not independent corroboration.[43][44][45]
 - **Dec 27 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2970555268) (`10:27:46`). [transcript](Transcripts/2970555268.md) uses the original Twitch audio and marks mute labels, cue gaps, and withheld material.[49] Neither the [full Twitch mirror](https://www.youtube.com/watch?v=swPjc3BJvRo) nor the [full Kick mirror](https://www.youtube.com/watch?v=lk-zb3EYHkw) advertised timed English captions at review.[51][52]
 - **Dec 29 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2972581237) (`10:48:32`). [transcript](Transcripts/2972581237.md) covers all served Twitch audio slices and marks mute labels, cue gaps, and withheld material. Neither full YouTube mirror advertised speech captions.[55][56][57] The Gaming edit corroborates selected lines on a separate clock; no captions were spliced in.[59][65]
+- **Dec 31 primary:** [completed Twitch replay](https://www.twitch.tv/videos/2974282403) (`10:07:22`). [transcript](Transcripts/2974282403.md) covers the served Twitch audio and marks mute labels, long cue gaps, and withheld text.[66] Kick carried the same completed broadcast; the shorter xQc Gaming edit corroborates selected lines on its own clock. Neither is a second broadcast, and no Gaming captions were spliced into the transcript.[1][67]
 - Machine transcripts can mistranscribe names and numbers, conflate chat/TTS and the streamer, or omit speech. Silent actions, typed-but-unspoken prompts, screen contents, hidden tool settings, and private skill files are not recovered. The workflow files are original adaptations.
 
 ## Sources
@@ -120,3 +123,8 @@ Ask for the behavior and one observable outcome, not a particular implementation
 [59] https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=832s
 [64] https://www.twitch.tv/videos/2972581237?t=10h22m35s
 [65] https://www.youtube.com/watch?v=PO9Vn2GaZ2c&t=17549s
+[66] https://www.twitch.tv/videos/2974282403
+[67] https://www.youtube.com/watch?v=gT-8Pbhpj9s
+[70] https://www.twitch.tv/videos/2974282403?t=5h11m13s
+[71] https://www.youtube.com/watch?v=gT-8Pbhpj9s&t=9730s
+[72] https://www.twitch.tv/videos/2974282403?t=7h24m11s
